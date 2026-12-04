@@ -3,3 +3,24 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+.Umarxon-h1{
+    color: aqua;
+    font-size: 100px;
+}
+
+
+.Umarxon-p{
+   color: green;
+}
+
+
+.Umarxon-h3{
+    background-color: red;
+    font-size: 30px;
+}
+
+.Umarxon-ul {
+   color: green;
+}
+
