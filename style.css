@@ -3,3 +3,16 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+.said-h1{
+    color: blue;
+    font-size: 30px;
+}
+
+.said-ul{
+    background-color: green;
+}
+
+.said-p{
+    font-size: 40px;
+}
